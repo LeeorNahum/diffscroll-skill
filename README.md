@@ -1,7 +1,7 @@
 # diffscroll-skill
 
-The agent skill for [Diffscroll](https://diffscroll.dev), the live read-only Git diff viewer. It hands the user a diff to review.
+The agent skill for [Diffscroll](https://diffscroll.dev), the live read-only Git diff viewer. It lets an agent put a diff on your screen when you ask to see it.
 
-When an agent finishes an edit it is not committing, or the user asks to see the changes, the skill opens the changed file or folder in Diffscroll and keeps working while the user reads.
+Say "show me the diff", "let me look before you commit", or name Diffscroll, and the agent opens the changed file or folder, a commit, or a comparison. It opens nothing on its own when it finishes an edit or reviews code, and it leaves the diff in the chat when that is where you want it. Once you approve the change or are done looking, it closes the window it opened.
 
-`SKILL.md` holds the trigger, the command, its rules, and the one line to tell the user.
+`SKILL.md` holds the trigger, when to open and close a window, and the command.

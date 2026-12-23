@@ -10,6 +10,7 @@ This file is for agents editing the skill. Keep maintainer rules here, not in `S
 
 ## Editing Rules
 
+- A window opens only because a person asked to see changes. The description and the body both say so, because the description decides whether the skill loads and the body decides what a loaded skill does. Change them together, and test both directions: an agent that opens a window nobody asked for, and one that no longer opens it when a person asks.
 - The command on PATH is the only contract. Never name an operating system, a shell, an install location, or a binary. The skill must read as true on every platform Diffscroll runs on without being edited when a platform is added.
 - Keep every frontmatter string quoted and free of colons.
 - Do not record dates, measurements, timings, session evidence, or incident stories. State the contract and at most one clause on why a rule exists.
